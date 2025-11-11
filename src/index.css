@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "poppins" , sans-serif;
+}
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Color__Switcher__Wrapper{
+  height: auto;
+  width: 50vw;
+  border: 1px solid rgba(231, 231, 231, 0.541);
+  border-radius: 10px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px 30px;
+  background-color: crimson;
+}
+.Color__Switcher__Heading{
+  text-decoration: underline;
+  font-weight: 600;
+}
+.About__Project__Intro{
+  width: 90%;
+  text-align: center;
+  word-wrap: break-word;
+}
+h2{
+  font-weight: 500;
+  color: rgb(255, 255, 85);
+}
+.Color__Buttons__Wrapper{
+  border: 1px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.Color__Buttons__Wrapper button{
+  flex: 1 1 0;
+  font-weight: 500;
+  padding: 15px 35px;
+  background-color: #eeeeee;
+  border-radius: 5px;
+  border: 1px solid #eeeeee98;
+}
+.Color__Buttons__Wrapper button:hover{
+  background-color: #eeeeeec7;
+}
+.Color__Buttons__Wrapper button:active{
+  background-color: #f8e4e4dc;
+}
+.Color__Input__Box{
+  width: 100%;
+}
+input{
+  height: 60px;
+  width: 100%;
+  padding: 5px;
+}
+.Input__SetBG__Box button{
+  padding: 15px 35px;
+  background-color: #eeeeee;
+  border-radius: 5px;
+  border: 1px solid #eeeeee98;
+  font-weight: 500;
+}
+@media (max-width:1280px) {
+  .Color__Switcher__Wrapper{
+    width: 70vw;
+  }
+}
+@media (max-width:820px) {
+  .Color__Switcher__Wrapper{
+    width: 90vw;
+  }
+  h1{
+    font-size: 2rem;
+    text-align: center;
+  }
+  .About__Project__Intro{
+    font-size: 0.7rem;
+  }
+  h2{
+    font-size: 1.4rem;
+    text-align: center;
+  }
+}
